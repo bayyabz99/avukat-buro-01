@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim - Kurumsal Hukuk Bürosu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+       (function(){
+          emailjs.init({
+            publicKey: "BURAYA_EMAILJS_PUBLIC_KEY_GELECEK",
+          });
+       })();
+    </script>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fa-solid fa-scale-balanced logo-icon"></i>
+                    <span class="logo-text">Hukuk<span class="accent">Bürosu</span></span>
+                </a>
+            </div>
+            
+            <div class="mobile-menu-toggle" id="mobile-menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <nav class="main-nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Anasayfa</a></li>
+                    <li class="dropdown">
+                        <a href="hakkimizda.html" class="nav-link">Hakkımızda <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="hakkimizda.html#vizyon">Vizyon ve Misyon</a></li>
+                            <li><a href="hakkimizda.html#neden-biz">Neden Biz?</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="calisma-alanlarimiz.html" class="nav-link">Çalışma Alanlarımız <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="calisma-alanlarimiz.html#aile-hukuku">Aile Hukuku</a></li>
+                            <li><a href="calisma-alanlarimiz.html#ceza-hukuku">Ceza Hukuku</a></li>
+                            <li><a href="calisma-alanlarimiz.html#is-hukuku">İş Hukuku</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="hukuki-videolar.html" class="nav-link">Hukuki Videolar</a></li>
+                    <li><a href="hukuki-makaleler.html" class="nav-link">Hukuki Makaleler</a></li>
+                    <li><a href="basinda-biz.html" class="nav-link">Basında Biz</a></li>
+                    <li><a href="iletisim.html" class="nav-link btn-iletisim">İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header section-padding bg-light" style="margin-top: 80px;">
+        <div class="container">
+            <div class="section-title text-center" style="margin-bottom:0;">
+                <h1 style="font-size:3rem; color:var(--primary-color);">İletişim</h1>
+                <div class="title-underline center"></div>
+                <p class="subtitle" style="margin-top:1rem;">Hukuki destek ve randevu için bize ulaşın.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="section-padding">
+        <div class="container hero-container" style="margin-top:0;">
+            <div class="hero-content">
+                <h2 style="font-family:var(--font-heading); font-size:2rem; margin-bottom:1rem;">Ofisimizi Ziyaret Edin</h2>
+                <ul class="contact-info" style="color:var(--text-dark); font-size:1.2rem; margin-top:2rem;">
+                    <li style="margin-bottom:1.5rem;"><i class="fa-solid fa-location-dot" style="font-size:1.5rem; width:30px; color:var(--primary-color);"></i> Büyükdere Cad. Adalet Plaza K:5 Şişli / İstanbul</li>
+                    <li style="margin-bottom:1.5rem;"><i class="fa-solid fa-phone" style="font-size:1.5rem; width:30px; color:var(--primary-color);"></i> +90 (212) 555 00 00</li>
+                    <li style="margin-bottom:1.5rem;"><i class="fa-solid fa-envelope" style="font-size:1.5rem; width:30px; color:var(--primary-color);"></i> info@kurumsal-hukuk.com</li>
+                    <li style="margin-bottom:1.5rem;"><i class="fa-solid fa-clock" style="font-size:1.5rem; width:30px; color:var(--primary-color);"></i> Pzt - Cum: 09:00 - 18:00</li>
+                </ul>
+            </div>
+            
+            <div class="hero-form-wrapper">
+                <div class="form-card">
+                    <h3>Mesaj Gönderin</h3>
+                    <p>En kısa sürede tarafınıza dönüş sağlanacaktır.</p>
+                    
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="user_name" name="user_name" placeholder="Ad Soyad" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="user_phone" name="user_phone" placeholder="Telefon Numarası" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="user_email" name="user_email" placeholder="E-posta Adresi" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Mesaj Konusu" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4" placeholder="Mesaj İçeriği" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span class="btn-text">Gönder</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    
+                    <!-- Notification Box -->
+                    <div id="form-notification" class="notification hidden">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Mesajınız başarıyla iletildi. En kısa sürede dönüş yapılacaktır.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 20. Google Maps Iframe -->
+    <section>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3009.6800720492864!2d28.98801861537243!3d41.05051867929424!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab711516eef35%3A0xc3b83c7ce3a2b7!2zTmlcdTAxNWZhbnRhxZ_EsSwgXmRfc21lbg!5e0!3m2!1str!2str!4v1682939384774!5m2!1str!2str" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <!-- Contact Details Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-scale-balanced logo-icon"></i>
+                    <span class="logo-text">Hukuk<span class="accent">Bürosu</span></span>
+                </div>
+                <p class="footer-desc">Adaletin güvenilir adresi. Hukuki süreçlerinizde uzman bir ekiple ilerlemek için bizimle iletişime geçin.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Hızlı Menü</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Anasayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>İletişim Bilgileri</h3>
+                <ul class="contact-info">
+                    <li><i class="fa-solid fa-location-dot"></i> Büyükdere Cad. Adalet Plaza K:5 Şişli / İstanbul</li>
+                    <li><i class="fa-solid fa-phone"></i> +90 (212) 555 00 00</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@kurumsal-hukuk.com</li>
+                    <li><i class="fa-solid fa-clock"></i> Pzt - Cum: 09:00 - 18:00</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Kurumsal Hukuk Bürosu. Tüm Hakları Saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

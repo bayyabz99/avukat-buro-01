@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurumsal Hukuk Bürosu - Profesyonel Çözümler</title>
+    <meta name="description" content="Alanında uzman avukat kadromuzla, bireysel ve kurumsal müvekkillerimize ulusal ve uluslararası alanda hukuki danışmanlık hizmeti sunuyoruz.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+       (function(){
+          emailjs.init({
+            publicKey: "BURAYA_EMAILJS_PUBLIC_KEY_GELECEK",
+          });
+       })();
+    </script>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fa-solid fa-scale-balanced logo-icon"></i>
+                    <span class="logo-text">Hukuk<span class="accent">Bürosu</span></span>
+                </a>
+            </div>
+            
+            <div class="mobile-menu-toggle" id="mobile-menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <nav class="main-nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Anasayfa</a></li>
+                    <li class="dropdown">
+                        <a href="hakkimizda.html" class="nav-link">Hakkımızda <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="hakkimizda.html#vizyon">Vizyon ve Misyon</a></li>
+                            <li><a href="hakkimizda.html#neden-biz">Neden Biz?</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="calisma-alanlarimiz.html" class="nav-link">Çalışma Alanlarımız <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="calisma-alanlarimiz.html#aile-hukuku">Aile Hukuku</a></li>
+                            <li><a href="calisma-alanlarimiz.html#ceza-hukuku">Ceza Hukuku</a></li>
+                            <li><a href="calisma-alanlarimiz.html#is-hukuku">İş Hukuku</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="hukuki-videolar.html" class="nav-link">Hukuki Videolar</a></li>
+                    <li><a href="hukuki-makaleler.html" class="nav-link">Hukuki Makaleler</a></li>
+                    <li><a href="basinda-biz.html" class="nav-link">Basında Biz</a></li>
+                    <li><a href="iletisim.html" class="nav-link btn-iletisim">İletişim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Integrated Form -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Haklarınızı Güvenle Savunuyoruz.</h1>
+                <p>Alanında uzman kadromuzla, bireysel ve kurumsal müvekkillerimize şeffaf, stratejik ve sonuç odaklı hukuki çözümler sunuyoruz.</p>
+                <div class="hero-buttons">
+                    <a href="hakkimizda.html" class="btn btn-outline">Hakkımızda Daha Fazla</a>
+                    <a href="calisma-alanlarimiz.html" class="btn btn-primary">Çalışma Alanlarımız</a>
+                </div>
+            </div>
+            
+            <div class="hero-form-wrapper">
+                <div class="form-card">
+                    <h3>Hızlı Danışma Formu</h3>
+                    <p>Bize ulaşın, hukuki sürecinizi birlikte değerlendirelim.</p>
+                    
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="user_name" name="user_name" placeholder="Ad Soyad" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="user_phone" name="user_phone" placeholder="Telefon Numarası" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="user_email" name="user_email" placeholder="E-posta Adresi" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Mesaj Konusu" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4" placeholder="Mesaj İçeriği" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span class="btn-text">Gönder</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    
+                    <!-- Notification Box -->
+                    <div id="form-notification" class="notification hidden">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Mesajınız başarıyla iletildi. En kısa sürede dönüş yapılacaktır.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section (Sıkça Sorulan Sorular) -->
+    <section class="faq-section section-padding">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Sıkça Sorulan Sorular</h2>
+                <div class="title-underline center"></div>
+                <p class="subtitle">Hukuki süreçler hakkında en çok merak edilen konularda bilgilendirmeler.</p>
+            </div>
+            
+            <div class="faq-accordion">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Anlaşmalı boşanma davası ne kadar sürer?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Evliliğin 1 yılı doldurmuş olması durumunda, eşlerin her konuda anlaştığı bir protokolle açılan anlaşmalı boşanma davaları, mahkemelerin yoğunluğuna bağlı olarak ortalama 1 ila 2 ay içerisinde tek celsede sonuçlanmaktadır.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>İşe iade davası açma süresi nedir?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>İş sözleşmesinin geçerli bir sebep bildirilmeden feshinden itibaren, işçi fesih bildiriminin tebliği tarihinden itibaren 1 ay içerisinde zorunlu arabulucuya başvurmak zorundadır. Arabuluculuk sürecinde anlaşma sağlanamazsa, son tutanağın tutulmasından itibaren 2 hafta içinde İş Mahkemesinde dava açılmalıdır.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Karakol veya savcılıkta ifade verirken avukat bulundurmak zorunlu mu?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Kural olarak üst sınırı 5 yıldan fazla hapis cezasını gerektiren suçlarda, yaş küçüklüğünde ve sağır/dilsiz olma durumlarında avukat (müdafi) bulundurmak zorunludur. Ancak ceza ne olursa olsun ifadesi alınan kişinin kendini doğru savunabilmesi ve hukuki hak kayıplarına uğramaması için ifade alınırken her zaman avukat bulundurması şiddetle tavsiye edilir.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Kıdem tazminatına hak kazanmanın şartları nelerdir?</h3>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Kıdem tazminatı için aynı işverene bağlı olarak en az 1 yıl çalışmış olmak gerekir. İş sözleşmesinin işveren tarafından haksız nedenle, işçi tarafından haklı nedenle veya askerlik, emeklilik, evlilik (kadın işçi için) gibi yasal nedenlerle feshedilmesi durumunda ödenir.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brief Teaser Before Footer -->
+    <section class="cta-section section-padding bg-light">
+        <div class="container text-center">
+            <h2>Hukuki Süreçlerinizde Yanınızdayız</h2>
+            <p style="margin-bottom: 2rem;">Deneyimli alt yapımızla şirketinizin veya şahsi sorunlarınızın çözümü için bir tık uzağınızdayız.</p>
+            <a href="iletisim.html" class="btn btn-primary" style="padding:15px 30px; font-size:1.1rem;">Hemen Randevu Alın</a>
+        </div>
+    </section>
+
+    <!-- Contact Details Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-scale-balanced logo-icon"></i>
+                    <span class="logo-text">Hukuk<span class="accent">Bürosu</span></span>
+                </div>
+                <p class="footer-desc">Adaletin güvenilir adresi. Hukuki süreçlerinizde uzman bir ekiple ilerlemek için bizimle iletişime geçin.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Hızlı Menü</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Anasayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="calisma-alanlarimiz.html">Çalışma Alanlarımız</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>İletişim Bilgileri</h3>
+                <ul class="contact-info">
+                    <li><i class="fa-solid fa-location-dot"></i> Büyükdere Cad. Adalet Plaza K:5 Şişli / İstanbul</li>
+                    <li><i class="fa-solid fa-phone"></i> +90 (212) 555 00 00</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@kurumsal-hukuk.com</li>
+                    <li><i class="fa-solid fa-clock"></i> Pzt - Cum: 09:00 - 18:00</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Kurumsal Hukuk Bürosu. Tüm Hakları Saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
